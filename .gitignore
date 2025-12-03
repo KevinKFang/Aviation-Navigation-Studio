@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+ENV/
+env/
+venv/
+pip-wheel-metadata/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+*.egg
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.tox/
+.nox/
+
+# Rust
+target/
+Cargo.lock
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Project local tooling
+.codex/
+.specify/
